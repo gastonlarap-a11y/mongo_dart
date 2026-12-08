@@ -1,5 +1,18 @@
 # mongo_dart
 
+A fork of [mongo-dart/mongo_dart](https://github.com/mongo-dart/mongo_dart), the MongoDB driver in
+pure Dart. In the local checkout `origin` is this fork and `upstream` is the original.
+
+## Rules
+
+- **This fork's `main` is not upstream's.** It carries `AGENTS.md` and `CLAUDE.md`, which upstream
+  does not have. A branch meant for a pull request upstream is cut from `upstream/main`, never
+  from `main`, and `main` is never merged into it.
+- **`fix/cosmos-vcore-compatibility` is never rewritten.** It is the head of upstream pull request
+  [#406](https://github.com/mongo-dart/mongo_dart/pull/406), and `manga-tracker-mobile` pins its
+  commit `b8d0a6a` in `pubspec.yaml` until that fix is published. No rebase, no force push, no
+  merge from `main`, and the branch is not deleted while either still depends on it.
+
 <!-- dev-harness:agreement:start -->
 <!-- Written by `harness repo adopt` from dev-harness/standards/agreement.md. Edit it there, then adopt again. -->
 
